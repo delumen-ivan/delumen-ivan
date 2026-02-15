@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=Ivan%20Delumen&reversal=false&textBg=false&fontColor=auto&fontSize=60&animation=blinking" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=gradient&text=Ivan%20Delumen&reversal=false&textBg=false&fontSize=60&animation=blinking" />
 </div>
 
 <h2 align="center">My Skill Set</h2>
@@ -42,6 +42,17 @@
 </a>
 <a href="https://www.behance.net/ivandelumen/" target="_blank">
 <img src="https://img.shields.io/badge/behance-%23191919.svg?&style=for-the-badge&logo=behance&logoColor=white" alt="behance" style="margin-bottom: 5px;" />
-</a>  
+</a> 
+
+<a href="https://ivan-web-portfolio.vercel.app/" target="_blank">
+  <img 
+    src="https://raw.githubusercontent.com/Nighty3098/DevIcons/refs/heads/main/badges/badges_Portfolio.png"
+    alt="portfolio"
+    width="130"
+    height="30"
+    style="margin-bottom: 5px;"
+  />
+</a>
+ 
 </div>
   
